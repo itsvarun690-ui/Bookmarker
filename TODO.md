@@ -1,0 +1,10 @@
+# LinkNest delivery outcomes
+
+- [x] **Dashboard overview and recent bookmarks:** Show the total number of bookmarks saved, collections, platforms, and favorites. Show recently added bookmark cards with a cover image, title, source platform, category, and saved date.
+- [x] **Add bookmark and cover selection:** Provide an add-link flow where a pasted URL previews the recognized platform. Let the user choose a category such as website, UI/UX, or dashboard, and a collection. Provide manual cover-image selection for bookmark cards. The chosen manual cover takes precedence over an automatically fetched thumbnail. Bookmark saving remains browser-only in this design phase.
+- [x] **Collections, categories, and favorites:** Provide navigation and filtering for collections, categories, and favorites, with a favorite control on bookmark cards.
+- [x] **Search and filters:** Let the user search bookmarks and filter by category, collection, platform, or favorite status.
+- [x] **Responsive dashboard:** Make the design usable on both desktop and mobile devices while keeping the UI simple and using Inter and Iconsax icons.
+- [x] **Login and signup screens:** Provide visual-only login and signup flows; do not connect authentication or persistence in this design phase.
+- [x] **Mobile floating navigation:** On mobile, show a floating navbar 20px above the bottom edge with Home, Collections, a central add-link button, Favorites, and Categories. Use Iconsax icons; let Collections and Categories open quick-select menus.
+- [x] **Automatic public page previews:** When a user pastes a link from Instagram, LinkedIn, Dribbble, Pinterest, Behance, or another website, retrieve the page title and thumbnail from publicly exposed Open Graph or Twitter metadata and use them in the add-link preview. Apply the detected platform when saving. Use the first exposed metadata image when a page provides more than one. If a site blocks unauthenticated access or does not expose preview metadata, show an unavailable state and allow manual cover selection; do not bypass sign-in or anti-bot controls. Requests must be restricted to public HTTP(S) destinations.
